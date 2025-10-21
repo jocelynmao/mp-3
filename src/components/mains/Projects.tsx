@@ -74,7 +74,7 @@ export default function Projects() {
         setSecondNum("");
         setResult("");
     };
-    const negResult = (result) => {
+    const negResult = (result: string | number) => {
         return {
             color: Number(result) < 0 ? "red" : "black"
         };
